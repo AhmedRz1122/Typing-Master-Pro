@@ -1,0 +1,25 @@
+[package]
+name = "typing-master-pro"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Terminal typing trainer with words, numbers, symbols, and mixed drills"
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
+crossterm = "0.29"
+dirs = "7"
+rand = "0.10.5"
+ratatui = "0.30.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[[bin]]
+name = "typing-master-pro"
+path = "src/main.rs"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = "symbols"
