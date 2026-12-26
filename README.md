@@ -24,8 +24,48 @@ The flow follows a classic terminal typing game: title menu, config, live typing
 
 ## Requirements
 
-- Rust 1.85 or later
 - A terminal that can run a TUI: Windows CMD, Windows Terminal, or a Linux shell
+- Rust 1.85 or later, only if you build from source
+
+## Download
+
+Get the latest Windows and Linux builds from [Releases](https://github.com/AhmedRz1122/Typing-Master-Pro/releases). Prebuilt binaries do not need Rust installed.
+
+### Windows
+
+1. Download `typing-master-pro-windows-x86_64.zip`
+2. Extract the zip
+3. Open **Command Prompt** in that folder
+4. Run:
+
+```bat
+typing-master-pro.exe
+```
+
+Help:
+
+```bat
+typing-master-pro.exe --help
+```
+
+### Linux
+
+1. Download `typing-master-pro-linux-x86_64.tar.gz`
+2. Extract and run:
+
+```shell
+tar -xzf typing-master-pro-linux-x86_64.tar.gz
+chmod +x typing-master-pro
+./typing-master-pro
+```
+
+Help:
+
+```shell
+./typing-master-pro --help
+```
+
+The Linux release is a static x86_64 build, so it runs on most distributions.
 
 ## Run in CMD
 
